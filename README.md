@@ -4,7 +4,7 @@
 
 **Software Engineer · Backend & Full Stack · Distributed Systems**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amgoth-nithin-625ba2204)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amgoth-nithin)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/nithinamgoth7/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nithinamgoth7@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=AmgothNithin&style=for-the-badge&color=0A66C2)](https://github.com/AmgothNithin)
@@ -140,7 +140,7 @@ I'm currently open to backend, full stack, and SDE roles at product companies an
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amgoth-nithin-625ba2204)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amgoth-nithin)
 [![Email](https://img.shields.io/badge/Email-nithinamgoth7@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nithinamgoth7@gmail.com)
 
 </div>
